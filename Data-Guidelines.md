@@ -10,7 +10,7 @@ required and optional variables:
 |:--------|:--------|:----------|:------------|:---------:|
 |`id_var`|_USUBJID_|**character**|unique identifier of individual|**Yes**|
 |`timepoint_var`|_ADY_|**numeric**|study day of assessment|**Yes**|
-|`censor_timepoint_var`|_CNSR_|**character**|study day of censoring or last day on study|**No**|
+|`censor_timepoint_var`|_CNSRDY_|**character**|study day of censoring or last day on study|**No**|
 |`result_var`|_AVALC_|**character**|assessment value|**Yes**|
 |`result_order_var`|_AVAL_|**numeric**|assessment order|**Yes**|
 |`result_color_var`|_ACOLOR_|**character**|assessment color|**No**|
